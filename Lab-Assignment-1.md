@@ -101,14 +101,6 @@ Main function implementation and output:
 ### Task3:
 ---**Hari** ---
 ### Task4:
-
---**Praveen**--
-
-
-* Hive:
-
-**Hari**
-
 * Solr and Lucene:
 
 * Generated a instance directory lab1 using the following solrctl command
