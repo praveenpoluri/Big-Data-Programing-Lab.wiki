@@ -1,7 +1,6 @@
 ## Lab assignment 1
 
-1. **Team members                          Contribution**
-**Jagadheesh Maroju           1st problem - Facebook mutual friends**
+**Jagadheesh Maroju  --         1st problem - Facebook mutual friends**
 
 
 
