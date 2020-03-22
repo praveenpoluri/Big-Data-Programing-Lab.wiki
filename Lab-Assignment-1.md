@@ -79,8 +79,21 @@ D-E     B,C
 
 ### Task1:
 
----**jagadeesh** -----
+Mapper:
+In mapper, split each line with tab and store into an array. Now take first element of array and then loop into the remaining arrays in that split the each array again with : symbol then store the first element of each array in key and the second element of each array to be appended to output text with ,.
 
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Use%20case%201%20-%20Map%20reduce%20facebook/Documentation/Mapper.png)
+
+Reducer:
+In reducer, it takes the output key from mapper and split with , and loop through each element to find out any repeated element(this is going to be the mutual friend) is there. If any element is repeated that will get stored into reducer output with , separated. This process will continue to all the values from mapper.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Use%20case%201%20-%20Map%20reduce%20facebook/Documentation/Reducer.png)
+
+Main function implementation and output:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Use%20case%201%20-%20Map%20reduce%20facebook/Documentation/Main%20function.png)
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Use%20case%201%20-%20Map%20reduce%20facebook/Documentation/Output.png)
 ### Task2:
 
 ----**Paul** -----
