@@ -1,15 +1,29 @@
-## Lab assignment 1
 
-**Jagadheesh Maroju  --         1st problem - Facebook mutual friends**
+## Team Members and Collaboration:
+* **Jagadheesh Maroju**  -- 1st problem - Facebook mutual friends
+* **Paul Gomes** -- MapReduce algorithm on youtube dataset
+* **Hari Raju** --    Hive Use Case.
+* **Praveen Poluri**  -- Solr Use Case.
 
-
-
-### Introduction:
-
+## Aim: 
+*  **MapReduce For facebook mutual friends:** To implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop  through map-reduce diagram
 This Lab assignment is about finding the mutual friends of a persons in facebook using map reduce.
 
-### Solution:
+## Introduction:
+* MapReduce:
 
+---jagadeesh or Paul-----
+* Hive:
+------  Hari ------
+* Solr and Lucene:
+Apache Solr and Apache Lucene are two web applications that have been built to provide open source search platforms. Solr offers improved Internet search with real-time full-text search and index features. ... Whereas, Lucene is a Java library-based solution used for indexing and searching data.
+Apache Solr is an open source search platform built upon a Java library called Lucene. Solr is a popular search platform for Web sites because it can index and search multiple sites and return recommendations for related content based on the search query's taxonomy.
+
+### Objective: To implement Hadoop MapReduce, Hive, Apache Solr and Lucene on different datasets.
+
+### Algorithms:
+
+* MapReduce Algorithm for Facebook Dataset:
 1 . The given data set is in the format 
 A:B,C,D
 B:A,C,D,E
@@ -49,3 +63,42 @@ B-E     C,D
 C-D     A,B,E
 C-E     B,D
 D-E     B,C
+
+* MapReduce Algorithm for Youtube dataset:
+
+--- **Paul** ------
+
+
+## Tasks:(implementation with screenshots and description)
+
+### Task1:
+
+---**jagadeesh** -----
+
+### Task2:
+
+----**Paul** -----
+
+### Task3:
+---**Hari** ---
+### Task4:
+
+--**Praveen**--
+
+## Limitations:
+* MapReduce:
+---**jagadeesh or Paul**----
+* Hive:
+
+**Hari**
+
+* Solr and Lucene:
+
+**Praveen**
+
+## References:
+
+## Conclusion:
+
+
+
