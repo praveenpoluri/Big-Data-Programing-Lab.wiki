@@ -1,3 +1,10 @@
+## Lab assignment 1
+
+**Team members                          Contribution**
+**Jagadheesh Maroju           1st problem - Facebook mutual friends**
+
+
+
 ### Introduction:
 
 This Lab assignment is about finding the mutual friends of a persons in facebook using map reduce.
