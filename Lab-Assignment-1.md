@@ -100,8 +100,7 @@ Main function implementation and output:
 
 ### Task3:
 ---**Hari** ---
-### Task4:
-* Solr and Lucene:
+### Task4: Solr and Lucene
 
 * Generated a instance directory lab1 using the following solrctl command
 ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/inst-gen.PNG)
