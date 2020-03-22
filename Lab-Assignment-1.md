@@ -106,7 +106,13 @@ Main function implementation and output:
 
 ## Limitations:
 * MapReduce:
----**jagadeesh or Paul**----
+* Slow processing speed.
+* Support for batch processing only.
+* Latency
+* Not easy to use since it involves in java coding.
+* Security
+* No caching
+* Lengthy line of code
 * Hive:
 
 **Hari**
