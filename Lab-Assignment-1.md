@@ -104,26 +104,97 @@ Main function implementation and output:
 
 --**Praveen**--
 
-## Limitations:
-* MapReduce:
-* Slow processing speed.
-* Support for batch processing only.
-* Latency
-* Not easy to use since it involves in java coding.
-* Security
-* No caching
-* Lengthy line of code
+
 * Hive:
 
 **Hari**
 
 * Solr and Lucene:
 
-**Praveen**
+* Generated a instance directory lab1 using the following solrctl command
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/inst-gen.PNG)
+
+* To verify the generated lab1 instance directory i am listing the directory using following ls command:
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/ls-gen-inst.PNG)
+
+* Check for the existence of schema.xml which is default solr schema file using the above solr command.
+
+* Created an instance directory lab7 using the solrctl command as shown below:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/cre-inst-coll.PNG)
+
+* Created a collection lab7 using the solrctl command as shown above.
+* We can visualize the solrctl collection in Solr UI as shown below and copy the data from superheroes dataset and paste it in Sol collection as shown in below UI:(https://www.kaggle.com/claudiodavi/superhero-set/data#heroes_information.csv)
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/luc-win-file-load.PNG)
+
+### Queries:
+
+* **Query1:** To get all the rows of the table when Height=185.0
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/q1-height-185.0.PNG)
+
+* **Query2:** To get all the names of superheroes(filter) where Gender is Male and published by Marvel Comics
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/q2-gen-male-pub-maco-filter-name.PNG)
+
+* **Query3:** To filter name, Gender and Height of super heroes whose height is between 191 and 200.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/q2-gen-male-pub-maco-filter-name.PNG)
+
+* **Query4:** To filter name, Gender and Height of super heroes where race is human
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/q4-race-human-fil-na-Ge-He-Pub.PNG)
+
+* **Query5:** To get name, Gender, Publisher and Height of super heroes whose name start with Agent in descending order of height.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/q5-name-agent-height-desc-fil-na-ge-hei-pub.PNG)
+
+* **Query6:** To get name, Gender, Publisher and Height of super heroes whose name start with Agent with highlight filter(hl.fl) on name, Gender.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/q6-hl.PNG)
+
+* **Query7:** To get name, Gender, Publisher and Height of super heroes whose name start with Agent with start row 1 and end row 3, display in json format.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/q7.PNG)
+
+* **Query8:**  To get name, Gender, Publisher and Height of super heroes whose name start with Agent with facet field as height:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/q8-facet.PNG)
+
+* **Query9:** To get name, Gender, Publisher and Height of super heroes whose name start with Agent with start row 1 and end row 3, display in json format facet field as height and facet prefix as 170
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/q9-facet.PNG)
+
+* **Query10:** To get name, Gender, Publisher and Height of super heroes whose name start with Agent with raw query parameter Gender Female and facet field:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Solr/Documentation/q10.PNG)
+
+## Limitations:
+* MapReduce:
+ Slow processing speed.
+ Support for batch processing only.
+ Latency
+ Not easy to use since it involves in java coding.
+ Security
+ No caching
+ Lengthy line of code
+
+* Lucene:
+
+ No formal support contracts
+ No assured availability of training or other professional services to fulfill specific software needs or assist with 
+ building an application
+ No formalized release testing program, release schedule or assurance of upgrade compatability, though Lucene/Solr 
+ contributions must have unit testing before they are committed to the code, and releases receive integrated testing
 
 ## References:
 
+https://www.tutorialspoint.com/apache_solr/apache_solr_faceting.htm
+https://www.kaggle.com/claudiodavi/superhero-set/data#heroes_information.csv
+
 ## Conclusion:
+
 
 
 
