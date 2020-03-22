@@ -9,6 +9,13 @@
 *  **MapReduce For facebook mutual friends:** To implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop  through map-reduce diagram
 This Lab assignment is about finding the mutual friends of a persons in facebook using map reduce.
 
+* **Hive:**
+  ---**Hari**--
+* **Solr and Lucene:**
+1. Create a Solr Collection including our own Field Types.
+2. Perform 10 intuitive questions in Dataset(e.g.:pattern recognition,topic discussion, most important terms, etc.). Use  your innovation to think out of box. 
+3. Implement atleast 5 nested queries among the 10. c.Record the time execution for the queries.
+
 ## Introduction:
 * MapReduce:
 MapReduce is a programming model for writing applications that can process Big Data in parallel on multiple nodes. MapReduce provides analytical capabilities for analyzing huge volumes of complex data.
