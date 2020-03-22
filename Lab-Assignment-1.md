@@ -1,6 +1,6 @@
 
 ## Team Members and Collaboration:
-* **Jagadheesh Maroju**  -- 1st problem - Facebook mutual friends
+* **Jagadheesh Maroju**  -- MapReduce algorithm to find out mutual friends on facebook data set.
 * **Paul Gomes** -- MapReduce algorithm on youtube dataset
 * **Hari Raju** --    Hive Use Case.
 * **Praveen Poluri**  -- Solr Use Case.
