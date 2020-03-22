@@ -11,8 +11,7 @@ This Lab assignment is about finding the mutual friends of a persons in facebook
 
 ## Introduction:
 * MapReduce:
-
----jagadeesh or Paul-----
+MapReduce is a programming model for writing applications that can process Big Data in parallel on multiple nodes. MapReduce provides analytical capabilities for analyzing huge volumes of complex data.
 * Hive:
 ------  Hari ------
 * Solr and Lucene:
