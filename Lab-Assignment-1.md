@@ -158,6 +158,7 @@ Print name of the heroes whose height is between 150 and 160.
 
 ### Query6:
 Write a case query to print gender.
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/query6.png)
 
 ### Query7:
 write a join query to join two tables heroes_info and super_heroes and print the selected columns from two tables.
