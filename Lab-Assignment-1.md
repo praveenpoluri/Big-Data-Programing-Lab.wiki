@@ -154,6 +154,7 @@ Select average height of the heroes whose gender is female.
 
 ### Query5:
 Print name of the heroes whose height is between 150 and 160.
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/query5.png)
 
 ### Query6:
 Write a case query to print gender.
