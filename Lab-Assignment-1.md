@@ -134,6 +134,7 @@ Repeat the above steps for creating a table called super_hero_powers and load th
 
 Select *from super_power_heroes;
 
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/super_heroes_info.png)
 
 ## Queries:
 ### Query1:
