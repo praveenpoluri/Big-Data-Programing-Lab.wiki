@@ -10,7 +10,10 @@
 This Lab assignment is about finding the mutual friends of a persons in facebook using map reduce.
 
 * **Hive:**
-  ---**Hari**--
+1. Create Hive Table and perform queries for Use case based on Superheroes data set
+2. Use built-in functions in the queries
+3. Perform 10 intuitive questions in Data set(e.g.:   pattern recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box.
+
 * **Solr and Lucene:**
 1. Create a Solr Collection including our own Field Types.
 2. Perform 10 intuitive questions in Dataset(e.g.:pattern recognition,topic discussion, most important terms, etc.). Use  your innovation to think out of box. 
@@ -19,8 +22,13 @@ This Lab assignment is about finding the mutual friends of a persons in facebook
 ## Introduction:
 * MapReduce:
 MapReduce is a programming model for writing applications that can process Big Data in parallel on multiple nodes. MapReduce provides analytical capabilities for analyzing huge volumes of complex data.
-* Hive:
-------  Hari ------
+
+* HIVE:
+Hive is a warehouse system which is used to store the structured data on Hadoop filesystem.
+Hive uses Hive SQL to implement the queries and it is similar to SQl language
+It is used for reading, writing, and managing large data sets that are stored in Apache Hadoop files.
+Hive gives a SQL-like interface to query data stored in various databases and file systems that integrate with Hadoop.
+
 * Solr and Lucene:
 Apache Solr and Apache Lucene are two web applications that have been built to provide open source search platforms. Solr offers improved Internet search with real-time full-text search and index features. ... Whereas, Lucene is a Java library-based solution used for indexing and searching data.
 Apache Solr is an open source search platform built upon a Java library called Lucene. Solr is a popular search platform for Web sites because it can index and search multiple sites and return recommendations for related content based on the search query's taxonomy.
@@ -99,7 +107,55 @@ Main function implementation and output:
 ----**Paul** -----
 
 ### Task3:
----**Hari** ---
+Enter into hive using Hive command.
+Create database called hivedb in hive using below command:
+create database hivedb;
+After creating the database we need to use the same for creating the table by using below command:
+use hivedb;
+Screenshot
+
+**Create a table called heroes_info using the below command: **
+create table heroes_info(id int, name string, gender string, eyecolor string, race string, haircolor string, height int, publisher string, skincolor string, alignment string, weight int) row format delimited fields terminated by ‘,’ stored as textfile;
+
+Load the heroes_information.csv into the newly created table heroes_info using following command: 
+load data local inpath‘/home/cloudera/Downloads/heroes_information’ into table heroes_info;
+Query the heroes_info table to check the data has been loaded into table using below command: 
+select * from heroes_info;
+Screenshot
+
+Repeat the above steps for creating a table called super_hero_powers and load the data in to it.
+
+## Queries:
+### Query1:
+To get total weight of the heroes whose height is above 100.
+
+### Query2:
+To get the name and height of heroes order by height.
+
+### Query3:
+Concatinate the gender and height of heroes who has no hair color.
+
+### Query4:
+Select average height of the heroes whose gender is female.
+
+### Query5:
+Print name of the heroes whose height is between 150 and 160.
+
+### Query6:
+Write a case query to print gender.
+
+### Query7:
+write a join query to join two tables heroes_info and super_heroes and print the selected columns from two tables.
+
+### Query8:
+create a table called joined_table and store the selected columns from both the tables into newly created table.
+
+### Query9:
+Get count of heroes whose height is between 170 and 200, weight is between 50 and 100.
+
+### Query10:
+Get name of the heroes in which publisher includes 'Comics'.
+
 ### Task4: Solr and Lucene
 
 * Generated a instance directory lab1 using the following solrctl command
@@ -178,6 +234,12 @@ Main function implementation and output:
  building an application
  No formalized release testing program, release schedule or assurance of upgrade compatability, though Lucene/Solr 
  contributions must have unit testing before they are committed to the code, and releases receive integrated testing
+
+**Hive**
+Limited subquery support
+It doesnot support updates and deletes
+Hive has OLTP processing issues.
+As it is a free source software no support would be provided.
 
 ## References:
 
