@@ -166,6 +166,7 @@ write a join query to join two tables heroes_info and super_heroes and print the
 
 ### Query8:
 create a table called joined_table and store the selected columns from both the tables into newly created table.
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/query8.png)
 
 ### Query9:
 Get count of heroes whose height is between 170 and 200, weight is between 50 and 100.
