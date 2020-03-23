@@ -141,6 +141,7 @@ To get total weight of the heroes whose height is above 100.
 
 ### Query2:
 To get the name and height of heroes order by height.
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/query2.png)
 
 
 ### Query3:
