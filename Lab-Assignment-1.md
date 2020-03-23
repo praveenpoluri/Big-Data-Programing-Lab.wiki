@@ -128,8 +128,6 @@ load data local inpath‘/home/cloudera/Downloads/heroes_information’ into tab
 Query the heroes_info table to check the data has been loaded into table using below command: 
 select * from heroes_info;
 
-![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/heroes_info.png)
-
 Repeat the above steps for creating a table called super_hero_powers and load the data in to it.
 
 Select *from super_power_heroes;
@@ -139,7 +137,7 @@ Select *from super_power_heroes;
 ## Queries:
 ### Query1:
 To get total weight of the heroes whose height is above 100.
-
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/query1.png)
 
 ### Query2:
 To get the name and height of heroes order by height.
