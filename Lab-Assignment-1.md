@@ -80,7 +80,7 @@ D-E     B,C
 
 * MapReduce Algorithm for Youtube dataset:
 
---- **Paul** ------
+
 
 
 ## Tasks:(implementation with screenshots and description)
@@ -102,11 +102,11 @@ Main function implementation and output:
 ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Use%20case%201%20-%20Map%20reduce%20facebook/Documentation/Main%20function.png)
 
 ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Use%20case%201%20-%20Map%20reduce%20facebook/Documentation/Output.png)
-### Task2:
 
-----**Paul** -----
 
-## Task3: HIVE
+
+
+## Task2: HIVE
 Enter into hive using Hive command.
 
 Create database called hivedb in hive using below command:
@@ -267,6 +267,11 @@ https://www.tutorialspoint.com/apache_solr/apache_solr_faceting.htm
 https://www.kaggle.com/claudiodavi/superhero-set/data#heroes_information.csv
 
 ## Conclusion:
+
+Implemented various tasks in MapReduce, Hive, Solr using Hadoop Ecosystem.
+
+
+
 
 
 
