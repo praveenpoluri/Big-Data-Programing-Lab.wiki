@@ -150,6 +150,7 @@ Concatinate the gender and height of heroes who has no hair color.
 
 ### Query4:
 Select average height of the heroes whose gender is female.
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/query4.png)
 
 ### Query5:
 Print name of the heroes whose height is between 150 and 160.
