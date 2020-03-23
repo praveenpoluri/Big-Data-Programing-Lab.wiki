@@ -174,6 +174,7 @@ Get count of heroes whose height is between 170 and 200, weight is between 50 an
 
 ### Query10:
 Get name of the heroes in which publisher includes 'Comics'.
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/query10.png)
 
 ### Task4: Solr and Lucene
 
