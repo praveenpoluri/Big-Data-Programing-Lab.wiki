@@ -106,13 +106,14 @@ Main function implementation and output:
 
 ----**Paul** -----
 
-### Task3:
+# ### Task3: HIVE
 Enter into hive using Hive command.
 Create database called hivedb in hive using below command:
 create database hivedb;
 After creating the database we need to use the same for creating the table by using below command:
 use hivedb;
-Screenshot
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/hivedb.png)
 
 **Create a table called heroes_info using the below command: **
 create table heroes_info(id int, name string, gender string, eyecolor string, race string, haircolor string, height int, publisher string, skincolor string, alignment string, weight int) row format delimited fields terminated by ‘,’ stored as textfile;
