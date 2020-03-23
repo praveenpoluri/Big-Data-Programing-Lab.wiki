@@ -162,6 +162,7 @@ Write a case query to print gender.
 
 ### Query7:
 write a join query to join two tables heroes_info and super_heroes and print the selected columns from two tables.
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/query7.png)
 
 ### Query8:
 create a table called joined_table and store the selected columns from both the tables into newly created table.
