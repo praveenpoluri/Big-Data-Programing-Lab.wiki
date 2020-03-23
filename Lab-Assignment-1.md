@@ -140,8 +140,10 @@ Select *from super_power_heroes;
 ### Query1:
 To get total weight of the heroes whose height is above 100.
 
+
 ### Query2:
 To get the name and height of heroes order by height.
+
 
 ### Query3:
 Concatinate the gender and height of heroes who has no hair color.
