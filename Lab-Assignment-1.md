@@ -146,6 +146,7 @@ To get the name and height of heroes order by height.
 
 ### Query3:
 Concatinate the gender and height of heroes who has no hair color.
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/query3.png)
 
 ### Query4:
 Select average height of the heroes whose gender is female.
