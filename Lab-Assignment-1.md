@@ -106,25 +106,34 @@ Main function implementation and output:
 
 ----**Paul** -----
 
-# ### Task3: HIVE
+## Task3: HIVE
 Enter into hive using Hive command.
+
 Create database called hivedb in hive using below command:
+
 create database hivedb;
+
 After creating the database we need to use the same for creating the table by using below command:
+
 use hivedb;
 
 ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/hivedb.png)
 
 **Create a table called heroes_info using the below command: **
+
 create table heroes_info(id int, name string, gender string, eyecolor string, race string, haircolor string, height int, publisher string, skincolor string, alignment string, weight int) row format delimited fields terminated by ‘,’ stored as textfile;
 
 Load the heroes_information.csv into the newly created table heroes_info using following command: 
 load data local inpath‘/home/cloudera/Downloads/heroes_information’ into table heroes_info;
 Query the heroes_info table to check the data has been loaded into table using below command: 
 select * from heroes_info;
-Screenshot
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab1/Hive/Documentation/heroes_info.png)
 
 Repeat the above steps for creating a table called super_hero_powers and load the data in to it.
+
+Select *from super_power_heroes;
+
 
 ## Queries:
 ### Query1:
