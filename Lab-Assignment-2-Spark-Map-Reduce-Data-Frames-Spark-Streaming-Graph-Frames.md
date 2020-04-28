@@ -9,7 +9,7 @@
 
 *  **MapReduce For facebook mutual friends:** To implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark through map-reduce diagram.This Lab assignment is about finding the mutual friends of a person in facebook using map reduce.
 
-* **Dataframes:** Creating Dataframe on given csv file and run 10 spark queries for pattern recognition, topic discussion on Dataframes
+* **Dataframes:** Creating Dataframe on given csv file and run 10 spark queries for pattern recognition, topic discussion on Dataframes using world cup dataset given
 
 * **Spark-Streaming:** To perform Word-Count on Twitter Streaming Data using Spark.
 
@@ -84,4 +84,6 @@ Implemented Spark map reduce, Dataframes, sql on dataframes, spark streaming, gr
 * https://spark.apache.org/docs/latest/api/python/index.html
 * https://spark.apache.org/docs/latest/streaming-programming-guide.html
 * https://graphframes.github.io/graphframes/docs/_site/index.html
+* https://graphframes.github.io/graphframes/docs/_site/user-guide.html
+* https://graphframes.github.io/graphframes/docs/_site/api/python/index.html
 
