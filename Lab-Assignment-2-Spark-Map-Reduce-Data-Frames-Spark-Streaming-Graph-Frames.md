@@ -39,7 +39,7 @@ GraphFrames is a package for Apache Spark which provides DataFrame-based Graphs.
 
 * **Map-Reduce Spark:**
 ---- Paul----
-
+Please find the documentation here [Wiki Link](https://github.com/paul-gmz/BDP-Lab2/wiki)
 
 * **Dataframes:**
 
