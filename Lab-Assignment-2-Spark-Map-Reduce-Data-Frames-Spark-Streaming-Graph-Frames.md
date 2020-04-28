@@ -42,7 +42,19 @@ GraphFrames is a package for Apache Spark which provides DataFrame-based Graphs.
 
 
 * **Dataframes:**
---------jagadeesh----
+
+## Introduction:
+
+1. Running queries on spark data frames created using below datasets
+    [https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv](https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv)
+
+   [https://www.kaggle.com/kemical/kickstarter-projectsa](https://www.kaggle.com/kemical/kickstarter-projectsa)
+
+
+Question a:
+Create  a  Spark  DataFrame  using  one  of  datasetsandtry  to  use  all  different StructType.
+
+ 
 
 * **Spark Streaming:**
 
