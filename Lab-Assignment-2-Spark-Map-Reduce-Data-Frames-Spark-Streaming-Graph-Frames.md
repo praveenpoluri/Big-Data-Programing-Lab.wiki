@@ -50,6 +50,27 @@ GraphFrames is a package for Apache Spark which provides DataFrame-based Graphs.
 
 * **Graphframes:**
 
+* Imported depedencies required for spark, sql context, dataframes and graphframes
+ 
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/GraphFrames-Task-4/Screenshots/import_dependencies.PNG)
+
+* Created spark context to connect to spark and created sql context to execute sql queries.
+* Created a dataframe using sqlcontext read api with header true. Registered temptable wordgame and showed it.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/GraphFrames-Task-4/Screenshots/dataframe_sql_create.PNG)
+
+* Deleted all the duplicates and created a new dataframe and registered a new temp table for new dataframe created after deleting duplicates.
+* Created vertices and edges for graphfarmes creation using sqlcontext of dataframes.
+* Imported garaphframes,Created graph on created edges, vertices using graphframes API.
+* Implemented pagerank algorithm on graph created with resetProbability and maximum number of iterations as parameters.
+* Viewed vertices from graphframe created after implementing pagerank algorithm.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/GraphFrames-Task-4/Screenshots/vertices_edges_create.PNG)
+
+* Viewed edges from graphframe created after implementing pagerank algorithm.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/GraphFrames-Task-4/Screenshots/pagerank-show.PNG)
+
 ## Limitations:
 
 **Map-Reduce Spark:**
