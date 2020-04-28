@@ -171,7 +171,10 @@ fetch record where country is USA
 
 * **Spark Streaming:**
 
--------- sai prasad-------
+1. Created a socket and assigned a port 8085 to stream the twitter data
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/Spark%20Streaming/streaming%20data1.png)
+
 
 * **Graphframes:**
 
