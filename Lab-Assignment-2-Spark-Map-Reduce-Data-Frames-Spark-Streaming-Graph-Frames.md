@@ -175,6 +175,9 @@ fetch record where country is USA
 
 ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/Spark%20Streaming/streaming%20data1.png)
 
+2. overloaded the method on_data which load the input data and prints the message
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/Spark%20Streaming/streaming%20data2.png)
 
 * **Graphframes:**
 
