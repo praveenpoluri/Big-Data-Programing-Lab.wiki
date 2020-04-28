@@ -183,6 +183,9 @@ fetch record where country is USA
 
 ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/Spark%20Streaming/streaming%20data.png)
 
+4. Written the program to print the word count of the twitter streaming data
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/Spark%20Streaming/wordcountprog.png)
 * **Graphframes:**
 
 * Imported depedencies required for spark, sql context, dataframes and graphframes
