@@ -51,10 +51,123 @@ GraphFrames is a package for Apache Spark which provides DataFrame-based Graphs.
    [https://www.kaggle.com/kemical/kickstarter-projectsa](https://www.kaggle.com/kemical/kickstarter-projectsa)
 
 
-Question a:
+### Question a:
 Create  a  Spark  DataFrame  using  one  of  datasetsandtry  to  use  all  different StructType.
 
+### Solution steps:
+
+1. Created data frame using the world cup matches data set and renamed the columns properly.
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Spark%20Data%20Frame.PNG)
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Struct%20Type.PNG)
+
+
+### Question b:
+Perform   10   intuitive   questions   in   Dataset 
+
+### Solution steps:
+
+### Query 1:
+top 5 home teams with highest number of goals.
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query1.PNG)
  
+### Query 2:
+Top 10 matches with highest number of goals
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query2.PNG)
+
+### Query 3:
+number of matches held year wise
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query3.PNG)
+
+### Query 4:
+number of matches in each group stage
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query4.PNG)
+
+### Query 5:
+Teams with the count of winning matches
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query5.PNG)
+
+### Query 6:
+matches held with extra time given
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query6.PNG)
+
+### Query 7:
+top 5 stadiums occupied highest number of spectators for the matches in dataset
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query7.PNG)
+
+### Query 8:
+Matches held on 8th June 1958
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query8.PNG)
+
+
+### Query 9:
+maximum all type of goals scored year wise
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query9.PNG)
+
+### Query 10:
+describe type of goals which gives count,mean,min and max
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query10.PNG)
+
+### Query 11:
+number of matches played in the year 1954
+
+   ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/Query11.PNG)
+
+
+### Question c:
+Perform  any  5  queries  in  Spark  RDD’s  and  Spark  Data  Frames.
+
+### Solution steps:
+
+Create RDD with the data set worldcup matches and ran queries on data frame and created RDD
+ 
+   ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/RDD.PNG)
+
+Query 1:
+total number of goals scored by a winning team in all the matches
+
+  ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/DF-RDD-1.PNG)
+
+### Query 2:
+How many times each country won cup
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/DF-RDD-2.PNG)
+
+### Query 3:
+countries with highest number of matches played in all the years 
+
+ ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/DF-RDD-3.PNG)
+
+### Query 4:
+records with country and winner same
+
+   ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/DF-RDD-4.PNG)
+
+  ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/DF-RDD-4-1.PNG)
+
+### Query 5:
+distinct countries in the records
+
+   ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/DF-RDD-5.PNG)
+
+### Query 6:
+fetch record where country is USA
+
+   ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/SparkDF/DF-RDD-6.PNG)
+
+
+  
 
 * **Spark Streaming:**
 
