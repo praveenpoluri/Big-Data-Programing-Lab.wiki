@@ -179,6 +179,10 @@ fetch record where country is USA
 
 ![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/Spark%20Streaming/streaming%20data2.png)
 
+3. Run the TwitterStreamData.py to stream the twitter data, uotput is shown below
+
+![](https://github.com/praveenpoluri/Big-Data-Programing-Lab/blob/master/Lab2/Documents/Spark%20Streaming/streaming%20data.png)
+
 * **Graphframes:**
 
 * Imported depedencies required for spark, sql context, dataframes and graphframes
